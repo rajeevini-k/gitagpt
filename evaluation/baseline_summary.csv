@@ -1,0 +1,2 @@
+configuration,questions_evaluated,precision_at_3,recall_at_3,mrr
+all-MiniLM-L6-v2 + cosine similarity,40,0.125,0.125,0.1875

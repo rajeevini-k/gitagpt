@@ -1,0 +1,41 @@
+question,theme,expected_references,retrieved_references,precision_at_3,recall_at_3,reciprocal_rank
+How can I stop getting angry when someone provokes me?,Anger,"[""BG 2.62"", ""BG 2.63"", ""BG 3.37""]","[""BG 2.63"", ""BG 2.36"", ""BG 11.42""]",0.3333333333333333,0.3333333333333333,1.0
+How can I control my emotions during difficult situations?,Emotional control,"[""BG 12.15"", ""BG 2.14"", ""BG 2.56""]","[""BG 2.63"", ""BG 12.11"", ""BG 6.34""]",0.0,0.0,0.0
+I keep thinking about things I cannot control. How do I manage my mind?,Overthinking,"[""BG 6.26"", ""BG 6.35"", ""BG 6.36""]","[""BG 6.34"", ""BG 18.57"", ""BG 8.12""]",0.0,0.0,0.0
+How can I develop a disciplined mind?,Discipline,"[""BG 6.10"", ""BG 6.35"", ""BG 6.36""]","[""BG 8.12"", ""BG 6.12"", ""BG 6.34""]",0.0,0.0,0.0
+How do I handle failure without losing confidence?,Failure,"[""BG 2.3"", ""BG 2.48"", ""BG 2.56""]","[""BG 1.29"", ""BG 2.35"", ""BG 12.11""]",0.0,0.0,0.0
+How can I work hard without worrying constantly about the outcome?,Work and results,"[""BG 2.47"", ""BG 2.48"", ""BG 3.19""]","[""BG 12.11"", ""BG 3.30"", ""BG 12.9""]",0.0,0.0,0.0
+What should I do when success and failure affect my peace of mind?,Equanimity,"[""BG 12.18"", ""BG 2.48"", ""BG 2.50""]","[""BG 18.57"", ""BG 6.15"", ""BG 12.9""]",0.0,0.0,0.0
+Should I avoid taking action when I am afraid of making mistakes?,Action,"[""BG 2.3"", ""BG 3.5"", ""BG 3.8""]","[""BG 2.40"", ""BG 12.11"", ""BG 4.14""]",0.0,0.0,0.0
+How can I fulfil my responsibilities without becoming attached to them?,Duty,"[""BG 2.47"", ""BG 3.19"", ""BG 3.30""]","[""BG 2.47"", ""BG 3.8"", ""BG 3.9""]",0.3333333333333333,0.3333333333333333,1.0
+Why should I follow my own path instead of comparing myself with others?,Own duty,"[""BG 18.47"", ""BG 18.48""]","[""BG 6.5"", ""BG 10.5"", ""BG 6.6""]",0.0,0.0,0.0
+How can I stop being controlled by my desires?,Desire,"[""BG 2.55"", ""BG 2.70"", ""BG 2.71""]","[""BG 12.11"", ""BG 16.11"", ""BG 18.57""]",0.0,0.0,0.0
+Why does constantly wanting more make me unhappy?,Greed and desire,"[""BG 16.21"", ""BG 2.70"", ""BG 2.71""]","[""BG 18.37"", ""BG 18.39"", ""BG 2.62""]",0.0,0.0,0.0
+How can I overcome attachment to material things?,Attachment,"[""BG 2.55"", ""BG 2.71"", ""BG 3.34""]","[""BG 3.19"", ""BG 2.62"", ""BG 3.34""]",0.3333333333333333,0.3333333333333333,0.3333333333333333
+How do I remain calm when people criticize me?,Criticism,"[""BG 12.15"", ""BG 12.18"", ""BG 12.19""]","[""BG 16.18"", ""BG 2.35"", ""BG 2.36""]",0.0,0.0,0.0
+How should I respond when someone treats me unfairly?,Relationships,"[""BG 12.13"", ""BG 12.18"", ""BG 2.56""]","[""BG 11.42"", ""BG 16.18"", ""BG 12.11""]",0.0,0.0,0.0
+How can I become more compassionate towards other people?,Compassion,"[""BG 12.13"", ""BG 16.2""]","[""BG 9.15"", ""BG 6.9"", ""BG 12.15""]",0.0,0.0,0.0
+How can I practise forgiveness?,Forgiveness,"[""BG 12.13"", ""BG 16.3""]","[""BG 3.30"", ""BG 18.66"", ""BG 11.44""]",0.0,0.0,0.0
+How can I reduce fear and become courageous?,Fear,"[""BG 12.15"", ""BG 16.1"", ""BG 2.3""]","[""BG 11.24"", ""BG 2.35"", ""BG 2.40""]",0.0,0.0,0.0
+How do I avoid reacting impulsively when my senses tempt me?,Sense control,"[""BG 3.34"", ""BG 3.41"", ""BG 6.26""]","[""BG 5.9"", ""BG 6.26"", ""BG 3.34""]",0.6666666666666666,0.6666666666666666,0.5
+How can I build better daily habits and routines?,Daily discipline,"[""BG 6.10"", ""BG 6.17"", ""BG 6.35""]","[""BG 18.52"", ""BG 2.50"", ""BG 3.8""]",0.0,0.0,0.0
+What does the Bhagavad Gita say about maintaining balance in life?,Balance,"[""BG 12.18"", ""BG 2.48"", ""BG 6.17""]","[""BG 6.33"", ""BG 2.48"", ""BG 3.7""]",0.3333333333333333,0.3333333333333333,0.5
+How can I deal with sadness and difficult experiences?,Adversity,"[""BG 12.15"", ""BG 2.14"", ""BG 2.56""]","[""BG 2.25"", ""BG 3.30"", ""BG 1.30""]",0.0,0.0,0.0
+How do I stop my mind from wandering while meditating?,Meditation,"[""BG 6.10"", ""BG 6.26"", ""BG 6.35""]","[""BG 6.34"", ""BG 8.12"", ""BG 12.6""]",0.0,0.0,0.0
+What should I do when I feel mentally exhausted?,Mental well-being,"[""BG 2.14"", ""BG 6.17"", ""BG 6.26""]","[""BG 18.52"", ""BG 1.29"", ""BG 6.26""]",0.3333333333333333,0.3333333333333333,0.3333333333333333
+How can I become less egoistic?,Ego,"[""BG 12.13"", ""BG 2.71"", ""BG 3.30""]","[""BG 18.59"", ""BG 16.18"", ""BG 18.58""]",0.0,0.0,0.0
+How can I develop humility and avoid pride?,Humility,"[""BG 16.2"", ""BG 16.3""]","[""BG 18.59"", ""BG 13.8"", ""BG 3.30""]",0.0,0.0,0.0
+What qualities should I develop to become a better person?,Character,"[""BG 16.1"", ""BG 16.2"", ""BG 16.3""]","[""BG 13.8"", ""BG 18.51"", ""BG 10.5""]",0.0,0.0,0.0
+How can I stop greed from influencing my decisions?,Greed,"[""BG 16.21"", ""BG 16.22"", ""BG 2.71""]","[""BG 12.11"", ""BG 16.21"", ""BG 14.12""]",0.3333333333333333,0.3333333333333333,0.5
+Why is anger considered harmful?,Consequences of anger,"[""BG 16.2"", ""BG 2.62"", ""BG 2.63""]","[""BG 2.63"", ""BG 2.62"", ""BG 3.37""]",0.6666666666666666,0.6666666666666666,1.0
+How can I become more patient when things take time?,Patience,"[""BG 16.3"", ""BG 2.14"", ""BG 6.35""]","[""BG 8.12"", ""BG 12.9"", ""BG 18.52""]",0.0,0.0,0.0
+How should I approach work when I do not feel motivated?,Motivation,"[""BG 2.3"", ""BG 2.47"", ""BG 3.8""]","[""BG 2.47"", ""BG 12.11"", ""BG 18.24""]",0.3333333333333333,0.3333333333333333,1.0
+How can I avoid becoming disturbed by praise and criticism?,Praise and criticism,"[""BG 12.18"", ""BG 12.19"", ""BG 2.56""]","[""BG 14.22"", ""BG 2.52"", ""BG 3.32""]",0.0,0.0,0.0
+What is the importance of controlling the senses?,Sense control,"[""BG 16.1"", ""BG 3.34"", ""BG 3.41""]","[""BG 5.9"", ""BG 15.9"", ""BG 3.34""]",0.3333333333333333,0.3333333333333333,0.3333333333333333
+How can I become content with what I have?,Contentment,"[""BG 12.14"", ""BG 2.70"", ""BG 2.71""]","[""BG 3.2"", ""BG 2.53"", ""BG 18.52""]",0.0,0.0,0.0
+How can I stay committed to my responsibilities even when they are difficult?,Commitment,"[""BG 18.48"", ""BG 3.19"", ""BG 3.8""]","[""BG 12.11"", ""BG 3.8"", ""BG 3.33""]",0.3333333333333333,0.3333333333333333,0.5
+What does the Gita teach about doing the right thing?,Right action,"[""BG 18.46"", ""BG 18.47"", ""BG 3.8""]","[""BG 3.1"", ""BG 3.31"", ""BG 18.6""]",0.0,0.0,0.0
+How can I overcome negative impulses?,Negative impulses,"[""BG 16.21"", ""BG 3.37"", ""BG 3.41""]","[""BG 12.11"", ""BG 3.8"", ""BG 18.57""]",0.0,0.0,0.0
+How can I surrender the results of my actions?,Surrender,"[""BG 12.6"", ""BG 2.47"", ""BG 3.30""]","[""BG 12.11"", ""BG 2.47"", ""BG 3.30""]",0.6666666666666666,0.6666666666666666,0.5
+How can I maintain inner peace despite external problems?,Inner peace,"[""BG 12.15"", ""BG 2.70"", ""BG 2.71""]","[""BG 2.64"", ""BG 6.15"", ""BG 2.66""]",0.0,0.0,0.0
+How can I find fulfilment through my work and responsibilities?,Purpose,"[""BG 18.46"", ""BG 18.47"", ""BG 3.19""]","[""BG 18.41"", ""BG 4.34"", ""BG 2.47""]",0.0,0.0,0.0
