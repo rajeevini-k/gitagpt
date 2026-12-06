@@ -2,125 +2,97 @@
 
 **Ancient Wisdom. Modern Understanding.**
 
-GitaGPT is an AI/ML project that connects Bhagavad Gita teachings with everyday life.
+GitaGPT is a Python-based AI/ML project that connects Bhagavad Gita teachings with everyday life.
 
-Users describe a personal concern, and the application retrieves three potentially relevant verses using semantic search. A language model then generates a simple explanation.
+Users enter a personal concern. The application retrieves three semantically relevant verses and generates an AI-powered explanation using a language model.
 
 ## Features
-- Natural-language input
+- Natural-language question input
 - Semantic search across 701 Bhagavad Gita verses
 - Retrieval of the top three matching verses
 - Sanskrit text, transliteration and English translation
-- AI-generated explanations
-- Interactive Streamlit interface
+- AI-generated explanations using Qwen 2.5 0.5B
+- Interactive command-line interface
 
-## How It Works
-1. User enters a question or concern.
-2. Sentence Transformers converts the question into an embedding.
-3. Cosine similarity compares it with precomputed verse embeddings.
-4. The top three matching verses are retrieved.
-5. The question and verses are passed to the language model.
-6. The model generates an explanation.
-7. Streamlit displays the results.
+## Architecture
+1. User submits a question.
+2. Sentence Transformers generates a query embedding.
+3. Cosine similarity ranks the verse embeddings.
+4. The top three verses are retrieved.
+5. Qwen generates an explanation based on the question and retrieved verses.
+6. Results are displayed in the terminal.
 
 ## Technology Stack
-| Component | Technology |
-|---|---|
-| Programming | Python |
-| Web framework | Streamlit |
-| Data processing | Pandas, NumPy |
-| Embedding model | all-MiniLM-L6-v2 |
-| Language model | Qwen2.5-0.5B-Instruct |
-| Deep learning | PyTorch |
-| Model integration | Hugging Face Transformers |
-| Version control | Git, GitHub |
+- Python
+- PyTorch
+- Hugging Face Transformers
+- Sentence Transformers
+- Qwen2.5-0.5B-Instruct
+- all-MiniLM-L6-v2
+- Pandas and NumPy
+- Git and GitHub
 
 ## Project Structure
 ```text
 gitagpt/
-├── app.py
+├── main.py
 ├── src/
 │   ├── __init__.py
 │   ├── retrieval.py
 │   └── response_generator.py
-├── data/processed/
-│   ├── bhagavad_gita_master.csv
-│   └── verse_embeddings.npy
+├── data/
+│   └── processed/
+│       ├── bhagavad_gita_master.csv
+│       └── verse_embeddings.npy
+├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
 
-## Dataset
-The processed dataset contains 701 Bhagavad Gita verses and 21 columns.
-The embedding matrix has a shape of (701, 384).
+## Setup
 
-The dataset and embeddings are maintained separately and are not included in this public repository. Obtain them from an authorized source and place them in data/processed/. Verify redistribution permissions before sharing them.
-
-## Installation and Setup
-
-### 1. Clone the repository
+Clone the repository:
 ```bash
 git clone https://github.com/rajeevini-k/gitagpt.git
 cd gitagpt
 ```
 
-### 2. Create a virtual environment
+Install dependencies:
 ```bash
-python -m venv venv
+pip install -r requirements.txt
 ```
 
-### 3. Activate the environment
-Windows:
-```bash
-venv\Scripts\activate
-```
-macOS/Linux:
-```bash
-source venv/bin/activate
-```
+Place the authorized dataset and embedding files inside `data/processed/`.
 
-### 4. Install dependencies
+Run the application:
 ```bash
-pip install streamlit torch transformers sentence-transformers pandas numpy
-```
-
-### 5. Add the required data files
-Place bhagavad_gita_master.csv and verse_embeddings.npy inside data/processed/.
-
-### 6. Run the application
-```bash
-streamlit run app.py
+python main.py
 ```
 
 The Hugging Face models are downloaded on first use. An internet connection is required for the initial download.
 
-## Example Use Case
-**User question:**
-"I am struggling with anger and overthinking. How can I handle these feelings?"
+## Dataset
+The processed dataset contains 701 Bhagavad Gita verses and 21 columns. The embedding matrix has a shape of (701, 384).
 
-GitaGPT retrieves potentially relevant verses and generates an explanation connecting their teachings to the user's concern.
+The dataset and embeddings are not included in this repository. Obtain them from an authorized source and verify redistribution permissions.
 
 ## Limitations
 - Semantic similarity does not guarantee direct relevance.
 - AI-generated explanations may contain inaccuracies.
-- Explanations are interpretations, not direct quotations from the Bhagavad Gita.
-- The current MVP retrieves three verses per query.
-- Explanation quality may vary with the small language model.
+- Explanations are interpretations, not direct scripture quotations.
+- The current application retrieves three verses per question.
 
 ## Future Improvements
-- Improve verse retrieval accuracy.
+- Improve retrieval relevance and evaluation.
 - Add multilingual support.
 - Include additional trusted translations and commentaries.
 - Add conversation history and follow-up questions.
-- Implement retrieval and response evaluation.
-- Deploy on a persistent hosting platform.
+- Evaluate generated responses for factual accuracy.
 
 ## Author
 **Rajeevini K**
 
-GitHub: https://github.com/rajeevini-k
-
-Project: https://github.com/rajeevini-k/gitagpt
+[GitHub](https://github.com/rajeevini-k) | [GitaGPT Repository](https://github.com/rajeevini-k/gitagpt)
 
 ---
-GitaGPT is an educational self-learning project. It does not replace original scriptures, traditional commentaries or qualified guidance.
+GitaGPT is an educational self-learning project. It does not replace original scriptures or traditional commentaries.
